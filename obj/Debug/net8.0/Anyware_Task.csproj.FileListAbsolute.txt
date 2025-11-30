@@ -259,3 +259,4 @@ E:\Working Projects\Anyware_Task\bin\Debug\net8.0\runtimes\win\lib\net7.0\System
 E:\Working Projects\Anyware_Task\bin\Debug\net8.0\Pipelines.Sockets.Unofficial.dll
 E:\Working Projects\Anyware_Task\bin\Debug\net8.0\StackExchange.Redis.dll
 E:\Working Projects\Anyware_Task\bin\Debug\net8.0\System.IO.Hashing.dll
+E:\Working Projects\Anyware_Task\obj\Debug\net8.0\Anyware_Task.sourcelink.json

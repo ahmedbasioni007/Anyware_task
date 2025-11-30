@@ -50,17 +50,17 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/Orders"
+                "$ref": "#/components/schemas/CreateOrderDto"
               }
             },
             "text/json": {
               "schema": {
-                "$ref": "#/components/schemas/Orders"
+                "$ref": "#/components/schemas/CreateOrderDto"
               }
             },
             "application/*+json": {
               "schema": {
-                "$ref": "#/components/schemas/Orders"
+                "$ref": "#/components/schemas/CreateOrderDto"
               }
             }
           }
@@ -147,17 +147,17 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/Orders"
+                "$ref": "#/components/schemas/UpdateOrderDto"
               }
             },
             "text/json": {
               "schema": {
-                "$ref": "#/components/schemas/Orders"
+                "$ref": "#/components/schemas/UpdateOrderDto"
               }
             },
             "application/*+json": {
               "schema": {
-                "$ref": "#/components/schemas/Orders"
+                "$ref": "#/components/schemas/UpdateOrderDto"
               }
             }
           }
@@ -193,6 +193,29 @@
   },
   "components": {
     "schemas": {
+      "CreateOrderDto": {
+        "required": [
+          "customerName",
+          "product"
+        ],
+        "type": "object",
+        "properties": {
+          "customerName": {
+            "minLength": 3,
+            "type": "string"
+          },
+          "product": {
+            "minLength": 2,
+            "type": "string"
+          },
+          "amount": {
+            "minimum": 0.01,
+            "type": "number",
+            "format": "double"
+          }
+        },
+        "additionalProperties": false
+      },
       "Orders": {
         "required": [
           "amount",
@@ -224,6 +247,34 @@
           "createdAt": {
             "type": "string",
             "format": "date-time"
+          }
+        },
+        "additionalProperties": false
+      },
+      "UpdateOrderDto": {
+        "required": [
+          "customerName",
+          "orderId",
+          "product"
+        ],
+        "type": "object",
+        "properties": {
+          "orderId": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "customerName": {
+            "minLength": 3,
+            "type": "string"
+          },
+          "product": {
+            "minLength": 2,
+            "type": "string"
+          },
+          "amount": {
+            "minimum": 0.01,
+            "type": "number",
+            "format": "double"
           }
         },
         "additionalProperties": false

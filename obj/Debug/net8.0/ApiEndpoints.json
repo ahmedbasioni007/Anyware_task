@@ -28,8 +28,8 @@
     "Order": 0,
     "Parameters": [
       {
-        "Name": "orders",
-        "Type": "Anyware_Task.Models.Orders",
+        "Name": "dto",
+        "Type": "Anyware_Task.DTOs.CreateOrderDto",
         "IsRequired": true
       }
     ],
@@ -85,8 +85,8 @@
         "IsRequired": true
       },
       {
-        "Name": "orders",
-        "Type": "Anyware_Task.Models.Orders",
+        "Name": "dto",
+        "Type": "Anyware_Task.DTOs.UpdateOrderDto",
         "IsRequired": true
       }
     ],

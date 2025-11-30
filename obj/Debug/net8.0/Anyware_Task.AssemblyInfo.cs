@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Anyware_Task")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+79c6dfd2efa86724cf6ecd8b02c8e75551e16367")]
 [assembly: System.Reflection.AssemblyProductAttribute("Anyware_Task")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Anyware_Task")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
